@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>打砖块 · Visual Coding 网页游戏 · 中等</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header id="hud" class="hud" aria-label="顶栏">
+  <span class="hud-item">得分 <b id="hud-score">0</b></span>
+  <span class="hud-item">命数 <b id="hud-lives">3</b></span>
+  <span class="hud-item">关卡 <b id="hud-level">1</b> / 3</span>
+</header>
+<canvas id="game" width="800" height="600" aria-label="打砖块场地"></canvas>
+<p id="message" class="message" role="status" aria-live="polite">第 1 关 · 按空格发球</p>
+<p id="hint" class="hint">操作：← → 方向键或鼠标移动挡板 · 空格发球 · R 重开本关</p>
+<script src="src/levels.js"></script>
+<script src="src/game.js"></script>
+</body>
+</html>

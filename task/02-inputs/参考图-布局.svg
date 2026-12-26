@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 800" width="1060" height="800" role="img" aria-labelledby="t d">
+  <title id="t">打砖块 · 布局参考图（自绘）</title>
+  <desc id="d">画布 800 × 600；砖块 8 列 5 行；挡板宽 120；顶栏在画布上方。尺寸单位为像素，与成品 1:1。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#9aa5c4"/>
+    </marker>
+  </defs>
+  <rect width="1060" height="800" fill="#05070f"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+    <text x="40" y="40" font-size="20" fill="#e9ecef">打砖块 · 布局参考图（自绘）</text>
+    <text x="40" y="60" font-size="13" fill="#9aa5c4">尺寸单位：像素；与成品 1:1；砖块阵型画的是第一关。</text>
+    <rect x="130" y="70" width="800" height="32" rx="4" fill="#141a33" stroke="#2a3358"/>
+    <text x="148" y="90" font-size="15" fill="#e9ecef">得分 <tspan fill="#ffd43b" font-weight="700">0</tspan></text>
+    <text x="530" y="90" font-size="15" fill="#e9ecef" text-anchor="middle">命数 <tspan fill="#ffd43b" font-weight="700">3</tspan></text>
+    <text x="912" y="90" font-size="15" fill="#e9ecef" text-anchor="end">关卡 <tspan fill="#ffd43b" font-weight="700">1</tspan> / 3</text>
+    <text x="116" y="90" font-size="14" fill="#ffd43b" text-anchor="end">顶栏</text>
+    <line x1="118" y1="86" x2="128" y2="86" stroke="#ffd43b" stroke-width="1"/>
+    <rect x="130" y="106" width="800" height="600" fill="#0b1020" stroke="#2a3358"/>
+    <text x="144" y="692" font-size="14" fill="#9aa5c4">画布 800 × 600</text>
+    <rect x="175" y="176" width="80" height="24" fill="#ff6b6b"/>
+    <rect x="175" y="176" width="80" height="3" fill="#ffffff" fill-opacity="0.25"/>
+    <rect x="175" y="197" width="80" height="3" fill="#000000" fill-opacity="0.22"/>
+    <rect x="265" y="176" width="80" height="24" fill="#ff6b6b"/>
+    <rect x="265" y="176" width="80" height="3" fill="#ffffff" fill-opacity="0.25"/>
+    <rect x="265" y="197" width="80" height="3" fill="#000000" fill-opacity="0.22"/>
+    <rect x="355" y="176" width="80" height="24" fill="#ff6b6b"/>
+    <rect x="355" y="176" width="80" height="3" fill="#ffffff" fill-opacity="0.25"/>
+    <rect x="355" y="197" width="80" height="3" fill="#000000" fill-opacity="0.22"/>
+    <rect x="445" y="176" width="80" height="24" fill="#ff6b6b"/>
+    <rect x="445" y="176" width="80" height="3" fill="#ffffff" fill-opacity="0.25"/>
+    <rect x="445" y="197" width="80" height="3" fill="#000000" fill-opacity="0.22"/>
+    <rect x="535" y="176" width="80" height="24" fill="#ff6b6b"/>
+    <rect x="535" y="176" width="80" height="3" fill="#ffffff" fill-opacity="0.25"/>
+    <rect x="535" y="197" width="80" height="3" fill="#000000" fill-opacity="0.22"/>
+    <rect x="625" y="176" width="80" height="24" fill="#ff6b6b"/>
+    <rect x="625" y="176" width="80" height="3" fill="#ffffff" fill-opacity="0.25"/>
+    <rect x="625" y="197" width="80" height="3" fill="#000000" fill-opacity="0.22"/>
+    <rect x="715" y="176" width="80" height="24" fill="#ff6b6b"/>
+    <rect x="715" y="176" width="80" height="3" fill="#ffffff" fill-opacity="0.25"/>
+    <rect x="715" y="197" width="80" height="3" fill="#000000" fill-opacity="0.22"/>
+    <rect x="805" y="176" width="80" height="24" fill="#ff6b6b"/>
+    <rect x="805" y="176" width="80" height="3" fill="#ffffff" fill-opacity="0.25"/>
+    <rect x="805" y="197" width="80" height="3" fill="#000000" fill-opacity="0.22"/>
+    <rect x="175" y="210" width="80" height="24" fill="#ff922b"/>
+    <rect x="175" y="210" width="80" height="3" fill="#ffffff" fill-opacity="0.25"/>
+    <rect x="175" y="231" width="80" height="3" fill="#000000" fill-opacity="0.22"/>
+    <rect x="265" y="210" width="80" height="24" fill="#ff922b"/>
+    <rect x="265" y="210" width="80" height="3" fill="#ffffff" fill-opacity="0.25"/>
+    <rect x="265" y="231" width="80" height="3" fill="#000000" fill-opacity="0.22"/>
+    <rect x="355" y="210" width="80" height="24" fill="#ff922b"/>
+    <rect x="355" y="210" width="80" height="3" fill="#ffffff" fill-opacity="0.25"/>
+    <rect x="355" y="231" width="80" height="3" fill="#000000" fill-opacity="0.22"/>
+    <rect x="445" y="210" width="80" height="24" fill="#ff922b"/>
+    <rect x="445" y="210" width="80" height="3" fill="#ffffff" fill-opacity="0.25"/>
+    <rect x="445" y="231" width="80" height="3" fill="#000000" fill-opacity="0.22"/>
+    <rect x="535" y="210" width="80" height="24" fill="#ff922b"/>
+    <rect x="535" y="210" width="80" height="3" fill="#ffffff" fill-opacity="0.25"/>
+    <rect x="535" y="231" width="80" height="3" fill="#000000" fill-opacity="0.22"/>
+    <rect x="625" y="210" width="80" height="24" fill="#ff922b"/>
+    <rect x="625" y="210" width="80" height="3" fill="#ffffff" fill-opacity="0.25"/>
+    <rect x="625" y="231" width="80" height="3" fill="#000000" fill-opacity="0.22"/>
+    <rect x="715" y="210" width="80" height="24" fill="#ff922b"/>
+    <rect x="715" y="210" width="80" height="3" fill="#ffffff" fill-opacity="0.25"/>
+    <rect x="715" y="231" width="80" height="3" fill="#000000" fill-opacity="0.22"/>
+    <rect x="805" y="210" width="80" height="24" fill="#ff922b"/>
+    <rect x="805" y="210" width="80" height="3" fill="#ffffff" fill-opacity="0.25"/>
+    <rect x="805" y="231" width="80" height="3" fill="#000000" fill-opacity="0.22"/>
+    <rect x="175" y="244" width="80" height="24" fill="#ffd43b"/>
+    <rect x="175" y="244" width="80" height="3" fill="#ffffff" fill-opacity="0.25"/>
+    <rect x="175" y="265" width="80" height="3" fill="#000000" fill-opacity="0.22"/>
+    <rect x="265" y="244" width="80" height="24" fill="#ffd43b"/>
+    <rect x="265" y="244" width="80" height="3" fill="#ffffff" fill-opacity="0.25"/>
+    <rect x="265" y="265" width="80" height="3" fill="#000000" fill-opacity="0.22"/>
+    <rect x="355" y="244" width="80" height="24" fill="#ffd43b"/>
+    <rect x="355" y="244" width="80" height="3" fill="#ffffff" fill-opacity="0.25"/>
+    <rect x="355" y="265" width="80" height="3" fill="#000000" fill-opacity="0.22"/>
+    <rect x="445" y="244" width="80" height="24" fill="#ffd43b"/>
+    <rect x="445" y="244" width="80" height="3" fill="#ffffff" fill-opacity="0.25"/>
+    <rect x="445" y="265" width="80" height="3" fill="#000000" fill-opacity="0.22"/>
+    <rect x="535" y="244" width="80" height="24" fill="#ffd43b"/>
+    <rect x="535" y="244" width="80" height="3" fill="#ffffff" fill-opacity="0.25"/>
+    <rect x="535" y="265" width="80" height="3" fill="#000000" fill-opacity="0.22"/>
+    <rect x="625" y="244" width="80" height="24" fill="#ffd43b"/>
+    <rect x="625" y="244" width="80" height="3" fill="#ffffff" fill-opacity="0.25"/>
+    <rect x="625" y="265" width="80" height="3" fill="#000000" fill-opacity="0.22"/>
+    <rect x="715" y="244" width="80" height="24" fill="#ffd43b"/>
+    <rect x="715" y="244" width="80" height="3" fill="#ffffff" fill-opacity="0.25"/>
+    <rect x="715" y="265" width="80" height="3" fill="#000000" fill-opacity="0.22"/>
+    <rect x="805" y="244" width="80" height="24" fill="#ffd43b"/>
+    <rect x="805" y="244" width="80" height="3" fill="#ffffff" fill-opacity="0.25"/>
+    <rect x="805" y="265" width="80" height="3" fill="#000000" fill-opacity="0.22"/>
+    <rect x="175" y="278" width="80" height="24" fill="#51cf66"/>
+    <rect x="175" y="278" width="80" height="3" fill="#ffffff" fill-opacity="0.25"/>
+    <rect x="175" y="299" width="80" height="3" fill="#000000" fill-opacity="0.22"/>
+    <rect x="265" y="278" width="80" height="24" fill="#51cf66"/>
+    <rect x="265" y="278" width="80" height="3" fill="#ffffff" fill-opacity="0.25"/>
+    <rect x="265" y="299" width="80" height="3" fill="#000000" fill-opacity="0.22"/>
+    <rect x="355" y="278" width="80" height="24" fill="#51cf66"/>
+    <rect x="355" y="278" width="80" height="3" fill="#ffffff" fill-opacity="0.25"/>
+    <rect x="355" y="299" width="80" height="3" fill="#000000" fill-opacity="0.22"/>
+    <rect x="445" y="278" width="80" height="24" fill="#51cf66"/>
+    <rect x="445" y="278" width="80" height="3" fill="#ffffff" fill-opacity="0.25"/>
+    <rect x="445" y="299" width="80" height="3" fill="#000000" fill-opacity="0.22"/>
+    <rect x="535" y="278" width="80" height="24" fill="#51cf66"/>
+    <rect x="535" y="278" width="80" height="3" fill="#ffffff" fill-opacity="0.25"/>
+    <rect x="535" y="299" width="80" height="3" fill="#000000" fill-opacity="0.22"/>
+    <rect x="625" y="278" width="80" height="24" fill="#51cf66"/>
+    <rect x="625" y="278" width="80" height="3" fill="#ffffff" fill-opacity="0.25"/>
+    <rect x="625" y="299" width="80" height="3" fill="#000000" fill-opacity="0.22"/>
+    <rect x="715" y="278" width="80" height="24" fill="#51cf66"/>
+    <rect x="715" y="278" width="80" height="3" fill="#ffffff" fill-opacity="0.25"/>
+    <rect x="715" y="299" width="80" height="3" fill="#000000" fill-opacity="0.22"/>
+    <rect x="805" y="278" width="80" height="24" fill="#51cf66"/>
+    <rect x="805" y="278" width="80" height="3" fill="#ffffff" fill-opacity="0.25"/>
+    <rect x="805" y="299" width="80" height="3" fill="#000000" fill-opacity="0.22"/>
+    <rect x="175" y="312" width="80" height="24" fill="#339af0"/>
+    <rect x="175" y="312" width="80" height="3" fill="#ffffff" fill-opacity="0.25"/>
+    <rect x="175" y="333" width="80" height="3" fill="#000000" fill-opacity="0.22"/>
+    <rect x="265" y="312" width="80" height="24" fill="#339af0"/>
+    <rect x="265" y="312" width="80" height="3" fill="#ffffff" fill-opacity="0.25"/>
+    <rect x="265" y="333" width="80" height="3" fill="#000000" fill-opacity="0.22"/>
+    <rect x="355" y="312" width="80" height="24" fill="#339af0"/>
+    <rect x="355" y="312" width="80" height="3" fill="#ffffff" fill-opacity="0.25"/>
+    <rect x="355" y="333" width="80" height="3" fill="#000000" fill-opacity="0.22"/>
+    <rect x="445" y="312" width="80" height="24" fill="#339af0"/>
+    <rect x="445" y="312" width="80" height="3" fill="#ffffff" fill-opacity="0.25"/>
+    <rect x="445" y="333" width="80" height="3" fill="#000000" fill-opacity="0.22"/>
+    <rect x="535" y="312" width="80" height="24" fill="#339af0"/>
+    <rect x="535" y="312" width="80" height="3" fill="#ffffff" fill-opacity="0.25"/>
+    <rect x="535" y="333" width="80" height="3" fill="#000000" fill-opacity="0.22"/>
+    <rect x="625" y="312" width="80" height="24" fill="#339af0"/>
+    <rect x="625" y="312" width="80" height="3" fill="#ffffff" fill-opacity="0.25"/>
+    <rect x="625" y="333" width="80" height="3" fill="#000000" fill-opacity="0.22"/>
+    <rect x="715" y="312" width="80" height="24" fill="#339af0"/>
+    <rect x="715" y="312" width="80" height="3" fill="#ffffff" fill-opacity="0.25"/>
+    <rect x="715" y="333" width="80" height="3" fill="#000000" fill-opacity="0.22"/>
+    <rect x="805" y="312" width="80" height="24" fill="#339af0"/>
+    <rect x="805" y="312" width="80" height="3" fill="#ffffff" fill-opacity="0.25"/>
+    <rect x="805" y="333" width="80" height="3" fill="#000000" fill-opacity="0.22"/>
+    <line x1="175" y1="164" x2="885" y2="164" stroke="#9aa5c4" stroke-width="1" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+    <text x="530" y="156" font-size="14" fill="#e9ecef" text-anchor="middle">砖块 8 列（每块 80 × 24，间隙 10）</text>
+    <line x1="161" y1="176" x2="161" y2="336" stroke="#9aa5c4" stroke-width="1" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+    <text x="153" y="256" font-size="14" fill="#e9ecef" text-anchor="middle" transform="rotate(-90 153 256)">5 行</text>
+    <rect x="470" y="666" width="120" height="14" fill="#22b8cf"/>
+    <rect x="470" y="666" width="120" height="3" fill="#ffffff" fill-opacity="0.35"/>
+    <line x1="470" y1="690" x2="590" y2="690" stroke="#9aa5c4" stroke-width="1" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+    <text x="602" y="678" font-size="14" fill="#e9ecef">挡板 宽 120</text>
+    <line x1="533.8" y1="648.7" x2="554.6" y2="591.3" stroke="#ffffff" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="6 6"/>
+    <circle cx="530" cy="659" r="7" fill="#ffffff"/>
+    <text x="560" y="607" font-size="13" fill="#9aa5c4">球（半径 7），发球方向竖直向上偏右 20°</text>
+    <line x1="130" y1="728" x2="930" y2="728" stroke="#9aa5c4" stroke-width="1" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+    <line x1="130" y1="710" x2="130" y2="734" stroke="#9aa5c4" stroke-width="1"/>
+    <line x1="930" y1="710" x2="930" y2="734" stroke="#9aa5c4" stroke-width="1"/>
+    <text x="530.0" y="748" font-size="14" fill="#e9ecef" text-anchor="middle">画布宽 800</text>
+    <line x1="956" y1="106" x2="956" y2="706" stroke="#9aa5c4" stroke-width="1" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+    <line x1="934" y1="106" x2="962" y2="106" stroke="#9aa5c4" stroke-width="1"/>
+    <line x1="934" y1="706" x2="962" y2="706" stroke="#9aa5c4" stroke-width="1"/>
+    <text x="976" y="406.0" font-size="14" fill="#e9ecef" text-anchor="middle" transform="rotate(90 976 406.0)">画布高 600</text>
+  </g>
+</svg>

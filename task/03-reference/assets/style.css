@@ -1,0 +1,71 @@
+/* 打砖块 · 页面样式（系统字体，零外链） */
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #05070f;
+  color: #e9ecef;
+  font-family: system-ui, -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 8px 0 6px;
+}
+
+/* 顶栏：与画布同宽的独立一行 */
+.hud {
+  width: 800px;
+  height: 32px;
+  margin-bottom: 4px;
+  padding: 0 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #141a33;
+  border: 1px solid #2a3358;
+  border-radius: 6px;
+  font-size: 16px;
+  line-height: 30px;
+  font-variant-numeric: tabular-nums;
+}
+
+.hud b {
+  display: inline-block;
+  min-width: 2.2em;
+  color: #ffd43b;
+  font-weight: 700;
+  text-align: right;
+}
+
+#game {
+  display: block;
+  width: 800px;
+  height: 600px;
+  background: #0b1020;
+  box-shadow: 0 0 0 1px #2a3358, 0 12px 32px rgba(0, 0, 0, 0.55);
+}
+
+/* 状态提示与操作指引 */
+.message {
+  width: 800px;
+  height: 22px;
+  margin: 6px 0 0;
+  font-size: 15px;
+  line-height: 22px;
+  text-align: center;
+  color: #ffd43b;
+}
+
+.hint {
+  width: 800px;
+  height: 20px;
+  margin: 0;
+  font-size: 13px;
+  line-height: 20px;
+  text-align: center;
+  color: #9aa5c4;
+}
